@@ -25,6 +25,11 @@ namespace
 	constexpr float ChizilganOyna = 0.25f;
 }
 
+// Redmi Note 11 (Adreno 610): 100 NPC x 5-6 qism ~1500 skinned draw call, GPU kadrning ~85 ms'i shu (2026-11-30 o'lchov).
+// Poligonni kamaytirish (LOD, LODBias) yordam bermadi - uzoqdagi NPC'larni chizmaslik kerak.
+static TAutoConsoleVariable<float> CVarMobilNpcMasofa(TEXT("bozor.Mobil.NpcMasofa"), 0.f,
+	TEXT("Telefonda NPC qismlari shu masofadan (sm) uzoqda chizilmaydi; 0 - cheklovsiz. AndroidDeviceProfiles.ini'da beriladi"));
+
 bool UBozorSamaradorlik::ShouldCreateSubsystem(UObject* Outer) const
 {
 	if (FParse::Param(FCommandLine::Get(), TEXT("SamaradorlikYoq"))) return false;
@@ -110,6 +115,11 @@ void UBozorSamaradorlik::NpcniSozla(ABozorNpc* Npc)
 		// to'qnashuv kapsulada; mesh'dagi fizika jismlari har kadr suyaklarga moslanardi (UpdateKinematicBonesToAnim)
 		M->SetGenerateOverlapEvents(false);
 		M->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+#if PLATFORM_ANDROID
+		const float NpcMasofa = CVarMobilNpcMasofa.GetValueOnGameThread();
+		if (NpcMasofa > 0.f && Npc->GetWorld()->GetFeatureLevel() == ERHIFeatureLevel::ES3_1)
+			M->SetCullDistance(NpcMasofa);
+#endif
 		const bool bQism = M != Tana && M->LeaderPoseComponent.Get() == Tana;
 		if (bQism)
 		{

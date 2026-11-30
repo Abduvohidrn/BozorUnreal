@@ -304,4 +304,7 @@ private:
 	UPROPERTY() TObjectPtr<class UStaticMesh> MobilOsmonMesh;
 	UPROPERTY() TObjectPtr<class UMaterialInterface> MobilOsmonMaterial;
 	UPROPERTY() TObjectPtr<class UTextureCube> MobilOsmonNuri;
+	// kompyuterdagi osmonning HDR surati (Scripts/mobil_osmon_surat.bat) va uni chizuvchi gumbaz materiali
+	UPROPERTY() TObjectPtr<class UTextureCube> MobilPcOsmon;
+	UPROPERTY() TObjectPtr<class UMaterialInterface> MobilPcOsmonMaterial;
 };

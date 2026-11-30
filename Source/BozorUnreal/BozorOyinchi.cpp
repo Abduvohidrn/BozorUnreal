@@ -25,12 +25,16 @@
 #include "Engine/StaticMesh.h"
 #include "Engine/TextureCube.h"
 #include "EngineUtils.h"
+#include "Materials/MaterialInstanceDynamic.h"
 #include "Materials/MaterialInterface.h"
 #if PLATFORM_ANDROID
 #include "Components/DirectionalLightComponent.h"
 #include "Components/SkyLightComponent.h"
 #include "Components/StaticMeshComponent.h"
+#include "Components/ExponentialHeightFogComponent.h"
 #include "Engine/DirectionalLight.h"
+#include "Engine/ExponentialHeightFog.h"
+#include "Engine/PostProcessVolume.h"
 #include "Engine/SkyLight.h"
 #include "Engine/StaticMeshActor.h"
 #endif
@@ -53,6 +57,25 @@ static TAutoConsoleVariable<float> CVarMiyaKorinishKutish(TEXT("bozor.MiyaKorini
 // 1 edi: karnaydan qaytgan bozor ovozi gap deb olinardi (2026-11-19) - endi faqat V bosib turib gapiriladi
 static TAutoConsoleVariable<int32> CVarQolsiz(TEXT("bozor.Qolsiz"), 0,
 	TEXT("Ovozli chat kabi qo'lsiz suhbat: 1 - suhbatda mikrofon o'zi tinglaydi (tugmasiz, gapni bo'lish mumkin), 0 - faqat V bosib turib"));
+
+// Telefon (ES3.1): Lumen yo'q - soyadagi joylarga qaytgan nur tushmaydi, sahna kompyuterdagidan xira chiqadi.
+// Qiymatlar AndroidDeviceProfiles.ini'da; sinovda -dpcvars=bozor.Mobil.OsmonNuri=2 kabi berib ko'rish mumkin.
+static TAutoConsoleVariable<float> CVarMobilOsmonNuri(TEXT("bozor.Mobil.OsmonNuri"), 1.6f,
+	TEXT("Telefonda osmon nuri (SkyLight) kuchi - Lumen'siz soyadagi joylarni yoritadi"));
+static TAutoConsoleVariable<float> CVarMobilOsmonYorqinlik(TEXT("bozor.Mobil.OsmonYorqinlik"), 0.04f,
+	TEXT("Telefondagi bulutli osmon gumbazining yorqinligi (ekspozitsiyaga qarab)"));
+static TAutoConsoleVariable<float> CVarMobilQuyosh(TEXT("bozor.Mobil.Quyosh"), 1.f,
+	TEXT("Telefonda quyosh kuchi ko'paytiruvchisi"));
+static TAutoConsoleVariable<float> CVarMobilEkspozitsiya(TEXT("bozor.Mobil.Ekspozitsiya"), 0.4f,
+	TEXT("Telefonda PostProcess ekspozitsiyasiga qo'shiladigan EV"));
+static TAutoConsoleVariable<int32> CVarMobilPcOsmon(TEXT("bozor.Mobil.PcOsmon"), 1,
+	TEXT("1 - telefonda kompyuter osmonining HDR surati (T_Osmon_PC) osmon va osmon nuri sifatida; 0 - eski bulutli gumbaz"));
+static TAutoConsoleVariable<float> CVarMobilPcOsmonYorqinlik(TEXT("bozor.Mobil.PcOsmonYorqinlik"), 1.f,
+	TEXT("Kompyuter osmoni surati gumbazining yorqinligi (1 - kompyuterdagidek)"));
+static TAutoConsoleVariable<float> CVarMobilPcOsmonNuri(TEXT("bozor.Mobil.PcOsmonNuri"), 1.f,
+	TEXT("Kompyuter osmoni suratidan osmon nuri kuchi ko'paytiruvchisi (1 - kompyuterdagi SkyLight kuchi)"));
+static TAutoConsoleVariable<float> CVarMobilToyinganlik(TEXT("bozor.Mobil.Toyinganlik"), 1.12f,
+	TEXT("Telefonda rang to'yinganligi (1 - o'zgarishsiz)"));
 
 namespace
 {
@@ -1721,11 +1744,16 @@ ABozorGameMode::ABozorGameMode()
 	HUDClass = ABozorHud::StaticClass();
 #if WITH_EDITOR || PLATFORM_ANDROID
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> OsmonMesh(TEXT("/Engine/EngineSky/SM_SkySphere.SM_SkySphere"));
-	static ConstructorHelpers::FObjectFinder<UMaterialInterface> OsmonMaterial(TEXT("/Engine/EngineSky/SkyAtmosphere/SkyAtmosphere_MaterialSkyDome.SkyAtmosphere_MaterialSkyDome"));
+	// SkyAtmosphere_MaterialSkyDome edi: telefonda to'q ko'k, bulutsiz chiqardi. Bu - bulutli oddiy (unlit) osmon
+	static ConstructorHelpers::FObjectFinder<UMaterialInterface> OsmonMaterial(TEXT("/Engine/EngineSky/M_Sky_Panning_Clouds2.M_Sky_Panning_Clouds2"));
 	static ConstructorHelpers::FObjectFinder<UTextureCube> OsmonNuri(TEXT("/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap"));
 	MobilOsmonMesh = OsmonMesh.Object;
 	MobilOsmonMaterial = OsmonMaterial.Object;
 	MobilOsmonNuri = OsmonNuri.Object;
+	static ConstructorHelpers::FObjectFinder<UTextureCube> PcOsmon(TEXT("/Game/Bozor/Mobil/T_Osmon_PC.T_Osmon_PC"));
+	static ConstructorHelpers::FObjectFinder<UMaterialInterface> PcOsmonMaterial(TEXT("/Game/Bozor/Mobil/M_Mobil_Osmon.M_Mobil_Osmon"));
+	MobilPcOsmon = PcOsmon.Object;
+	MobilPcOsmonMaterial = PcOsmonMaterial.Object;
 #endif
 }
 
@@ -1735,36 +1763,109 @@ void ABozorGameMode::StartPlay()
 	UWorld* Dunyo = GetWorld();
 	if (Dunyo->GetFeatureLevel() == ERHIFeatureLevel::ES3_1)
 	{
-		if (MobilOsmonMesh && MobilOsmonMaterial)
+		FVector QuyoshYonalishi(-0.6f, -0.6f, 0.5f);   // quyoshga qarab (yuqoriga musbat)
+		for (TActorIterator<ADirectionalLight> It(Dunyo); It; ++It)
+		{
+			const auto* Nur = Cast<UDirectionalLightComponent>(It->GetLightComponent());
+			if (Nur && Nur->bAtmosphereSunLight) { QuyoshYonalishi = -Nur->GetDirection(); break; }
+		}
+
+		// kompyuter osmonining surati bor bo'lsa - aynan o'sha ranglar (osmon gumbazi ham, osmon nuri ham)
+		const bool bPcOsmon = MobilPcOsmon && MobilPcOsmonMaterial && CVarMobilPcOsmon.GetValueOnGameThread() != 0;
+		if (bPcOsmon && MobilOsmonMesh)
 		{
 			AStaticMeshActor* Osmon = Dunyo->SpawnActor<AStaticMeshActor>();
 			if (Osmon)
 			{
 				UStaticMeshComponent* Mesh = Osmon->GetStaticMeshComponent();
 				Mesh->SetStaticMesh(MobilOsmonMesh);
-				Mesh->SetMaterial(0, MobilOsmonMaterial);
+				UMaterialInstanceDynamic* M = UMaterialInstanceDynamic::Create(MobilPcOsmonMaterial, Osmon);
+				M->SetTextureParameterValue(TEXT("Osmon"), MobilPcOsmon);
+				M->SetScalarParameterValue(TEXT("Yorqinlik"), CVarMobilPcOsmonYorqinlik.GetValueOnGameThread());
+				Mesh->SetMaterial(0, M);
 				Mesh->SetCastShadow(false);
 				Mesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
 				Mesh->SetCanEverAffectNavigation(false);
 				Osmon->SetActorScale3D(FVector(1000000.0 / FMath::Max(1.0, MobilOsmonMesh->GetBounds().SphereRadius)));
 			}
+			for (TActorIterator<AExponentialHeightFog> It(Dunyo); It; ++It)
+				if (UExponentialHeightFogComponent* Tuman = It->GetComponent()) Tuman->SetFogCutoffDistance(900000.f);
+			for (TActorIterator<ASkyLight> It(Dunyo); It; ++It)
+			{
+				USkyLightComponent* Nur = It->GetLightComponent();
+				if (!Nur) continue;
+				// kompyuterdagi SkyLight kuchi o'zgarmaydi: faqat real-time capture o'rniga tayyor surat
+				Nur->SetRealTimeCaptureEnabled(false);
+				Nur->SourceType = SLS_SpecifiedCubemap;
+				Nur->SetCubemap(MobilPcOsmon);
+				Nur->SetIntensity(Nur->Intensity * CVarMobilPcOsmonNuri.GetValueOnGameThread());
+			}
+		}
+		else if (MobilOsmonMesh && MobilOsmonMaterial)
+		{
+			AStaticMeshActor* Osmon = Dunyo->SpawnActor<AStaticMeshActor>();
+			if (Osmon)
+			{
+				UStaticMeshComponent* Mesh = Osmon->GetStaticMeshComponent();
+				Mesh->SetStaticMesh(MobilOsmonMesh);
+				// kompyuterdagi ochiq-ko'k, oq bulutli osmonga yaqin ranglar; yorqinlik ekspozitsiyaga moslanadi
+				UMaterialInstanceDynamic* M = UMaterialInstanceDynamic::Create(MobilOsmonMaterial, Osmon);
+				const float Y = CVarMobilOsmonYorqinlik.GetValueOnGameThread();
+				M->SetVectorParameterValue(TEXT("Zenith Color"), FLinearColor(0.20f, 0.42f, 0.85f));
+				M->SetVectorParameterValue(TEXT("Horizon color"), FLinearColor(0.80f, 0.90f, 1.0f));
+				M->SetVectorParameterValue(TEXT("Cloud color"), FLinearColor(1.0f, 1.0f, 1.0f, 0.f));
+				M->SetVectorParameterValue(TEXT("Overall Color"), FLinearColor(Y, Y, Y));
+				M->SetVectorParameterValue(TEXT("Light direction"), FLinearColor(QuyoshYonalishi.X, QuyoshYonalishi.Y, QuyoshYonalishi.Z));
+				M->SetScalarParameterValue(TEXT("Sun height"), FMath::Clamp(QuyoshYonalishi.Z, 0.f, 1.f));
+				M->SetScalarParameterValue(TEXT("Sun brightness"), 20.f);
+				M->SetScalarParameterValue(TEXT("Stars brightness"), 0.f);
+				M->SetScalarParameterValue(TEXT("Cloud speed"), 0.03f);
+				M->SetScalarParameterValue(TEXT("Cloud opacity"), 0.8f);
+				Mesh->SetMaterial(0, M);
+				Mesh->SetCastShadow(false);
+				Mesh->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+				Mesh->SetCanEverAffectNavigation(false);
+				Osmon->SetActorScale3D(FVector(1000000.0 / FMath::Max(1.0, MobilOsmonMesh->GetBounds().SphereRadius)));
+			}
+			// tuman 10 km'dagi gumbazni to'liq bo'yab, bulutlarni yashirardi: gumbazdan oldin to'xtaydi
+			for (TActorIterator<AExponentialHeightFog> It(Dunyo); It; ++It)
+			{
+				UExponentialHeightFogComponent* Tuman = It->GetComponent();
+				if (!Tuman) continue;
+				Tuman->SetFogCutoffDistance(900000.f);
+			}
 		}
 
-		for (TActorIterator<ASkyLight> It(Dunyo); It; ++It)
+		for (TActorIterator<ASkyLight> It(Dunyo); It && !bPcOsmon; ++It)
 		{
 			USkyLightComponent* Nur = It->GetLightComponent();
 			if (!Nur || !MobilOsmonNuri) continue;
 			Nur->SetRealTimeCaptureEnabled(false);
 			Nur->SourceType = SLS_SpecifiedCubemap;
 			Nur->SetCubemap(MobilOsmonNuri);
-			Nur->SetIntensity(0.5f);
-			Nur->SetLightColor(FLinearColor(1.0f, 0.94f, 0.86f));
+			// 0.5 va iliq rang edi: Lumen'siz soyalar qoramtir-ko'k bo'lib qolardi
+			Nur->SetIntensity(CVarMobilOsmonNuri.GetValueOnGameThread());
+			Nur->SetLightColor(FLinearColor(1.0f, 0.98f, 0.95f));
+		}
+		for (TActorIterator<APostProcessVolume> It(Dunyo); It; ++It)
+		{
+			if (!It->bUnbound) continue;
+			FPostProcessSettings& S = It->Settings;
+			S.bOverride_AutoExposureBias = true;
+			S.AutoExposureBias += CVarMobilEkspozitsiya.GetValueOnGameThread();
+			// to'yinganlik kulrang eski osmon nurini to'ldirardi; kompyuter osmonida ranglar o'zgartirilmaydi
+			if (!bPcOsmon)
+			{
+				const float T = CVarMobilToyinganlik.GetValueOnGameThread();
+				S.bOverride_ColorSaturation = true;
+				S.ColorSaturation = FVector4(T, T, T, 1.f);
+			}
 		}
 		for (TActorIterator<ADirectionalLight> It(Dunyo); It; ++It)
 		{
 			auto* Nur = Cast<UDirectionalLightComponent>(It->GetLightComponent());
 			if (!Nur || !Nur->bAtmosphereSunLight) continue;
-			Nur->SetIntensity(Nur->Intensity * 0.92f);
+			Nur->SetIntensity(Nur->Intensity * CVarMobilQuyosh.GetValueOnGameThread());
 			Nur->SetDynamicShadowDistanceMovableLight(FMath::Min(Nur->DynamicShadowDistanceMovableLight, 4500.f));
 			Nur->SetDynamicShadowDistanceStationaryLight(FMath::Min(Nur->DynamicShadowDistanceStationaryLight, 4500.f));
 			Nur->SetDynamicShadowCascades(2);

@@ -1,0 +1,20 @@
+[
+  {"ids":"M01", "name":"Chorsu avtobus bekati", "url":"https://commons.wikimedia.org/wiki/File:Chorsu_market_bus_stop.jpg", "detail":"Uzun soyabon, orqa to‘siq, o‘rindiq va yo‘nalish axboroti."},
+  {"ids":"M02 M03 M07", "name":"Eski Toshkent hovlilari, UNESCO", "url":"https://whc.unesco.org/en/tentativelists/6578/", "detail":"Ko‘cha tomoni yopiq, asosiy derazalar va ayvon ichki hovliga qaraydi."},
+  {"ids":"M04 M05 M06", "name":"Shayxontohur va Olmazor mahalla ko‘chalari", "url":"https://bayram-film.uz/locations-tashkent-en.html", "detail":"Suvalgan ko‘cha devori, ikki tabaqali darvoza va ichkariga qaragan fasad."},
+  {"ids":"M08", "name":"Chorsu mevasi va quruq meva rastalari", "url":"https://commons.wikimedia.org/wiki/File:078_Eski_Juva_Bozori,_mercat_cobert_de_Chorsu_(Taixkent),_fruita_seca.jpg", "detail":"Ochiq savdo tomoni, tokchadagi ajratilgan mahsulot va soyabon."},
+  {"ids":"M09", "name":"Chorsu tandir nonvoyxonasi", "url":"https://commons.wikimedia.org/wiki/Category:Chorsu_Bazaar_tandoor_bakery", "detail":"Non savdosi uchun alohida old qism, yon tomonda o‘choq mo‘risi."},
+  {"ids":"M10", "name":"Toshkent ‘Matbuot’ kiosklari", "url":"https://yandex.uz/maps/10335/tashkent/category/newsagents/184105888/?lang=ru", "detail":"Kichik metall kiosk, peshlavha va keng savdo oynasi."},
+  {"ids":"M11", "name":"Oila Market, Chilonzor 5-mavze, 19", "url":"https://yandex.com/maps/org/oila_market/237280074825/", "detail":"Kichik mahalla marketiga xos ko‘cha tomondagi vitrina va peshlavha."},
+  {"ids":"M12 M15", "name":"Mini Market, Chilonzor 17-mavze, 31", "url":"https://yandex.com/maps/org/mini_market/158073173467/", "detail":"Ko‘cha sathida savdo kirishi, vitrina yoki metall yopqich."},
+  {"ids":"M13", "name":"Korzinka, Chilonzor 10-mavze, 20/1", "url":"https://yandex.com/maps/10335/tashkent/house/10_chilonzor_mavzesi_20_1/YkAYdw5mSUcEQFprfX55cXtmbQ%3D%3D/inside/", "detail":"Oynali savdo fasadi va alohida orqa yuk tushirish kirishi."},
+  {"ids":"M14", "name":"999 dorixona, Chilonzor 16-mavze, 15", "url":"https://yandex.com/maps/org/apteka_999/1721918304/", "detail":"Ko‘cha tomondagi dorixona vitrinasiga yashil xoch qo‘shildi."},
+  {"ids":"M16 M17 M20 M32", "name":"Chilonzordagi besh qavatli panel uy", "url":"https://podrobno.uz/cat/obchestvo/budem-li-my-platit-bolshe-khoki/", "detail":"Panel choklari, turlicha yopilgan balkonlar, zinapoya oynasi va baland sokol."},
+  {"ids":"M21 M31 M33 M34", "name":"Chilonzordagi besh qavatli turar joy qatori", "url":"https://fergana.agency/news/120968/", "detail":"Yopiq va ochiq balkonlar, teksturali panel, kam derazali yon devorlar."},
+  {"ids":"M18 M22 M24 M28", "name":"Chilonzor 1-mavze arxiv suratlari", "url":"https://mytashkent.uz/2023/02/19/pervyj-kvartal-chilanzara-1958-1959-gody/", "detail":"To‘rt qavatli g‘ishtli fasad va ochiq metall panjarali balkonlar."},
+  {"ids":"M19 M23 M25 M26 M27 M29 M30", "name":"Chilonzor 11-mavze turar joyi, Docomomo", "url":"https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3", "detail":"To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."},
+  {"ids":"M35", "name":"158-maktab, Abdurauf Fitrat mahallasi", "url":"https://yandex.uz/maps/org/158_maktab/22282926821/panorama/", "detail":"Asosiy kirish ta’kidlangan, uzun sinf fasadi ritmli derazalar bilan ishlangan."},
+  {"ids":"M36", "name":"Chorsu yonidagi choyxona", "url":"https://bayram-film.uz/locations-tashkent-en.html", "detail":"Soyali kirish, yog‘och ustunlar va keng ayvon."},
+  {"ids":"M37", "name":"Islom ota masjidi, Jo‘rabek mahallasi", "url":"https://muslim.uz/uz/e/post/39150-islom-ota-jome-masjidi-ochildi-fotolavhalar", "detail":"Ravoqli kirish va gumbaz mahalla miqyosidagi loyiha hajmiga moslashtirildi."},
+  {"ids":"M38", "name":"Yakkatutdagi Tag Garage", "url":"https://yandex.com/maps/org/tag_garage/28854757733/", "detail":"Mustaqil metall darvozalar va alohida tom qoplamali xizmat bokslar."}
+]

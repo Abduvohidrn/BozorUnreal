@@ -1,0 +1,159 @@
+<title>Andoza binolar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Golos+Text:wght@400;500;600&display=swap">
+<style>
+/* Layout: sarlavha -> bo'limlar (bino turi) -> har bo'limda surat kartalari -> pastda tanlov xulosasi */
+:root {
+  --bg: #f1efea; --panel: #ffffff; --fg: #1f2422; --muted: #5f6763; --line: #dcd8cf;
+  --accent: #1d7d78; --accent-soft: #d7ece9; --tag: #ece6d8;
+  --f-head: "Rubik", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Golos Text", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #151816; --panel: #1d2120; --fg: #e6ebe8; --muted: #9aa49f; --line: #2e3532;
+  --accent: #5cc9c1; --accent-soft: #1d3634; --tag: #2b2a25; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #151816; --panel: #1d2120; --fg: #e6ebe8; --muted: #9aa49f; --line: #2e3532;
+  --accent: #5cc9c1; --accent-soft: #1d3634; --tag: #2b2a25; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-block: 28px 120px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-head); margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4vw, 36px); font-weight: 700; }
+h2 { font-size: 21px; font-weight: 600; }
+h3 { font-size: 17px; font-weight: 600; }
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 6px; }
+.lead { color: var(--muted); max-width: 70ch; margin: 8px 0 0; }
+section { margin-top: 36px; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.sec-head span { color: var(--muted); font-size: 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px; margin-top: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.card.on { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--tag); }
+.body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.body ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 14px; }
+.body li::marker { color: var(--accent); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--tag); }
+.credit { font-size: 12px; color: var(--muted); margin-top: auto; }
+.credit a { color: var(--muted); }
+label.pick { display: flex; align-items: center; gap: 8px; font-weight: 500; cursor: pointer; padding: 8px 10px; border-radius: 8px; background: var(--accent-soft); }
+label.pick input { width: 18px; height: 18px; accent-color: var(--accent); }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--line);
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.bar-in { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.bar p { margin: 0; flex: 1 1 300px; min-width: 0; font-size: 14px; }
+button { font: inherit; font-size: 14px; cursor: pointer; border: 1px solid var(--accent); background: var(--accent); color: var(--panel); border-radius: 8px; padding: 8px 14px; }
+button:focus-visible, label.pick:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <p class="eyebrow">Farhod bozori hududi · o'zimiz yasaydigan binolar</p>
+  <h1>Andoza binolar</h1>
+  <p class="lead">Fab'dagi pullik paketlar o'rniga shu haqiqiy Toshkent binolarini andoza qilib, modellarni noldan o'zimiz yasaymiz. Har kartada nimani modellashtirishimiz yozilgan. Yoqqanlarini belgilang, pastdagi matnni nusxalab menga yuboring.</p>
+  <div id="sections"></div>
+</div>
+
+<div class="bar">
+  <div class="bar-in">
+    <p id="summary">Hali hech narsa belgilanmagan.</p>
+    <button id="copy">Tanlovni nusxalash</button>
+  </div>
+</div>
+
+<script>
+const GROUPS = [
+  { nom: "Ko'p qavatli panel uylar", izoh: "hududda 148 ta bino", items: [
+    { id: "p9", img: "Chilonzor-19.jpg", nom: "9 qavatli panel uy, Chilonzor-19",
+      nima: ["Kulrang va moviy kvadrat plitali fasad", "Pushti rangli yopiq balkonlar (lodjiyalar)", "Tomdagi lift xonasi, sun'iy yo'ldosh antennalari", "Har uyda balkon rangi va oynalari tasodifiy almashadi"],
+      teg: ["asosiy kit", "9 qavat"] },
+    { id: "p7", img: "Apartment_building_in_Tashkent_Uzbekistan_.jpg", nom: "7 qavatli uy, pastida do'kon va kafe",
+      nima: ["Oq fasad, sariq tom karnizi", "Lodjiyalardagi to'lqinsimon naqshli panjaralar (Toshkentga xos)", "Birinchi qavatda shisha vitrinali do'kon va restoran", "Farhod ko'chasi bo'yidagi uylar shunday"],
+      teg: ["asosiy kit", "7 qavat", "do'kon qavati"] },
+    { id: "pq", img: "Tashkent_city_5.jpg", nom: "Quyosh to'sig'i bor fasad",
+      nima: ["Derazalar oldidagi uchburchak beton panellar: 1966-yildan keyingi Toshkent uslubi", "Ta'lim binolari va idoralarga ham ishlatsa bo'ladi", "Panel kitiga qo'shimcha modul sifatida"],
+      teg: ["qo'shimcha modul"] },
+  ]},
+  { nom: "Hovli uylar", izoh: "hududda 67 ta bino", items: [
+    { id: "h1", img: "Mironshoh_92.jpg", nom: "Bir qavatli hovli uy, Mironshoh ko'chasi",
+      nima: ["Suvoqli devor, shifer tom", "Ko'cha bo'ylab o'tgan sariq gaz quvuri", "Panjarali derazalar, darvoza", "Bir nechta variant: rang, tom, darvoza almashadi"],
+      teg: ["asosiy kit", "1 qavat"] },
+    { id: "h2", img: "Mironshoh_97.jpg", nom: "Eski oq uy, tirgak devorlari bilan",
+      nima: ["Oq ohak bilan bo'yalgan fasad", "Derazalar ustidagi uchburchak bezaklar", "G'isht tirgaklar, eski ko'cha tuyg'usi"],
+      teg: ["variant"] },
+  ]},
+  { nom: "Bozor", izoh: "Farhod bozori, yarmarka", items: [
+    { id: "b1", img: "Chorsu_Bazaar_Tashkent_Uzbekistan_-_2019-06-01_4.jpg", nom: "Yopiq rastalar shiyponi",
+      nima: ["Metall ustunlar va kamar shaklidagi to'sinlar", "Shaffof tomli shiypon", "Ko'kat va sabzavot rastasi, raqamli peshtaxta"],
+      teg: ["shiypon", "rasta"] },
+    { id: "b2", img: "Vegetable_section_of_Chorsu_Bazaar..jpg", nom: "Sabzavot rastasi",
+      nima: ["Beton peshtaxtalar, raqam lavhachalari", "Shiftdan osilgan paketlar (pashsha qaytargich)", "To'r qoplar, savatlar, tarozi"],
+      teg: ["rasta", "proplar"] },
+  ]},
+  { nom: "Maqbara", izoh: "Cho'pon ota maqbarasi", items: [
+    { id: "m1", img: "Chopon-ota_mausoleum_in_Tashkent.jpg", nom: "Cho'pon ota maqbarasi, Toshkent",
+      nima: ["Pishiq g'ishtli peshtoq, archa naqshli ravoq", "Ikki yon minora, qalamtosh gumbazchalar", "Kumushrang qubbali gumbaz, oy belgisi", "Atrofidagi qabriston devori"],
+      teg: ["qo'lda modellashtiriladi", "bitta bino"] },
+  ]},
+  { nom: "Ko'cha va belgilar", izoh: "hududning kayfiyati", items: [
+    { id: "k1", img: "Chilonzor_mahalla.jpg", nom: "Mahalla kirish ravog'i",
+      nima: ["Ustunli yarim doira ravoq, soatli minora", "Mahalla nomi yozuvi", "G'isht ustunchali temir panjara"],
+      teg: ["belgi", "kichik bino"] },
+    { id: "k2", img: "Chilonzor_tumani.jpg", nom: "Farhod bozori chorrahasi",
+      nima: ["Svetoforlar, piyoda yo'lagi belgilari", "Reklama ekrani, ko'cha chiroqlari", "Yo'l chetidagi daraxtlar va simlar"],
+      teg: ["chorraha", "proplar"] },
+  ]},
+];
+
+let META = {};
+const sel = new Set();
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+try { JSON.parse(localStorage.getItem("andoza-tanlov") || "[]").forEach(x => sel.add(x)); } catch (e) {}
+
+function render() {
+  const root = document.getElementById("sections");
+  root.innerHTML = GROUPS.map(g => `
+    <section>
+      <div class="sec-head"><h2>${esc(g.nom)}</h2><span>${esc(g.izoh)}</span></div>
+      <div class="grid">${g.items.map(it => {
+        const m = META[it.img] || {};
+        return `<article class="card ${sel.has(it.id) ? "on" : ""}" data-id="${it.id}">
+          <img src="${esc(it.img)}" alt="${esc(it.nom)}" loading="lazy">
+          <div class="body">
+            <h3>${esc(it.nom)}</h3>
+            <div class="tags">${it.teg.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+            <ul>${it.nima.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+            <label class="pick"><input type="checkbox" id="c-${it.id}" ${sel.has(it.id) ? "checked" : ""}> Shuni yasaymiz</label>
+            <div class="credit">Surat: ${esc(m.artist || "Wikimedia Commons")}, ${esc(m.license || "")} · <a href="${esc(m.page || "https://commons.wikimedia.org")}" target="_blank" rel="noopener">manba</a></div>
+          </div>
+        </article>`;
+      }).join("")}</div>
+    </section>`).join("");
+  root.querySelectorAll("input[type=checkbox]").forEach(cb => cb.addEventListener("change", () => {
+    const id = cb.id.slice(2);
+    cb.checked ? sel.add(id) : sel.delete(id);
+    cb.closest(".card").classList.toggle("on", cb.checked);
+    save(); summary();
+  }));
+  summary();
+}
+function save() { try { localStorage.setItem("andoza-tanlov", JSON.stringify([...sel])); } catch (e) {} }
+function names() { return GROUPS.flatMap(g => g.items).filter(it => sel.has(it.id)).map(it => it.nom); }
+function summary() {
+  const n = names();
+  document.getElementById("summary").textContent = n.length ? `Tanlangan (${n.length}): ${n.join("; ")}` : "Hali hech narsa belgilanmagan.";
+}
+document.getElementById("copy").addEventListener("click", async () => {
+  const text = "Shu binolarni yasaymiz: " + (names().join("; ") || "hech biri");
+  const btn = document.getElementById("copy");
+  try { await navigator.clipboard.writeText(text); btn.textContent = "Nusxalandi"; }
+  catch (e) {
+    const r = document.createRange(); r.selectNodeContents(document.getElementById("summary"));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Belgilandi, Ctrl+C bosing";
+  }
+  setTimeout(() => btn.textContent = "Tanlovni nusxalash", 2500);
+});
+fetch("manbalar.json").then(r => r.json()).then(j => { META = j; render(); }).catch(() => render());
+</script>

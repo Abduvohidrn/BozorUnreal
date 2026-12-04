@@ -1,0 +1,29 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T11:10:40Z",
+    "timestamp_areas_base": "2026-12-01T09:31:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "area",
+  "id": 3602434059,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Uchtepa Tumani",
+    "name:ru": "Учтепинский район",
+    "old_name": "Акмаль-Икрамовский район",
+    "place": "district",
+    "start_date": "1977",
+    "type": "boundary",
+    "wikidata": "Q2877277",
+    "wikipedia": "ru:Учтепинский район"
+  }
+}
+
+  ]
+}

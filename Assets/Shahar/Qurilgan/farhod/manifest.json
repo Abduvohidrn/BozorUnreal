@@ -1,0 +1,325 @@
+{
+ "hudud": "farhod",
+ "katak_m": 200.0,
+ "manba": "OpenStreetMap hissadorlari, ODbL",
+ "osm_sana": "2026-12-01T11:10:40Z",
+ "katakchalar": [
+  {
+   "nom": "SM_Shahar_farhod_0_0",
+   "x": 100.0,
+   "y": 100.0,
+   "binolar": 12,
+   "tri": 4172
+  },
+  {
+   "nom": "SM_Shahar_farhod_0_1",
+   "x": 100.0,
+   "y": 300.0,
+   "binolar": 9,
+   "tri": 2308
+  },
+  {
+   "nom": "SM_Shahar_farhod_0_2",
+   "x": 100.0,
+   "y": 500.0,
+   "binolar": 8,
+   "tri": 5595
+  },
+  {
+   "nom": "SM_Shahar_farhod_0_3",
+   "x": 100.0,
+   "y": 700.0,
+   "binolar": 7,
+   "tri": 3302
+  },
+  {
+   "nom": "SM_Shahar_farhod_0_4",
+   "x": 100.0,
+   "y": 900.0,
+   "binolar": 8,
+   "tri": 3214
+  },
+  {
+   "nom": "SM_Shahar_farhod_0_5",
+   "x": 100.0,
+   "y": 1100.0,
+   "binolar": 17,
+   "tri": 4494
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_0",
+   "x": 300.0,
+   "y": 100.0,
+   "binolar": 5,
+   "tri": 1322
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_1",
+   "x": 300.0,
+   "y": 300.0,
+   "binolar": 10,
+   "tri": 3523
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_2",
+   "x": 300.0,
+   "y": 500.0,
+   "binolar": 10,
+   "tri": 3403
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_3",
+   "x": 300.0,
+   "y": 700.0,
+   "binolar": 7,
+   "tri": 3331
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_4",
+   "x": 300.0,
+   "y": 900.0,
+   "binolar": 8,
+   "tri": 5137
+  },
+  {
+   "nom": "SM_Shahar_farhod_1_5",
+   "x": 300.0,
+   "y": 1100.0,
+   "binolar": 8,
+   "tri": 2064
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_0",
+   "x": 500.0,
+   "y": 100.0,
+   "binolar": 7,
+   "tri": 4788
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_1",
+   "x": 500.0,
+   "y": 300.0,
+   "binolar": 8,
+   "tri": 3012
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_2",
+   "x": 500.0,
+   "y": 500.0,
+   "binolar": 8,
+   "tri": 2987
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_3",
+   "x": 500.0,
+   "y": 700.0,
+   "binolar": 11,
+   "tri": 4011
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_4",
+   "x": 500.0,
+   "y": 900.0,
+   "binolar": 12,
+   "tri": 4388
+  },
+  {
+   "nom": "SM_Shahar_farhod_2_5",
+   "x": 500.0,
+   "y": 1100.0,
+   "binolar": 12,
+   "tri": 4459
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_0",
+   "x": 700.0,
+   "y": 100.0,
+   "binolar": 10,
+   "tri": 4803
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_1",
+   "x": 700.0,
+   "y": 300.0,
+   "binolar": 10,
+   "tri": 3840
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_2",
+   "x": 700.0,
+   "y": 500.0,
+   "binolar": 17,
+   "tri": 2790
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_3",
+   "x": 700.0,
+   "y": 700.0,
+   "binolar": 6,
+   "tri": 2043
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_4",
+   "x": 700.0,
+   "y": 900.0,
+   "binolar": 11,
+   "tri": 2426
+  },
+  {
+   "nom": "SM_Shahar_farhod_3_5",
+   "x": 700.0,
+   "y": 1100.0,
+   "binolar": 9,
+   "tri": 3523
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_0",
+   "x": 900.0,
+   "y": 100.0,
+   "binolar": 6,
+   "tri": 3188
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_1",
+   "x": 900.0,
+   "y": 300.0,
+   "binolar": 8,
+   "tri": 4236
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_2",
+   "x": 900.0,
+   "y": 500.0,
+   "binolar": 7,
+   "tri": 2275
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_3",
+   "x": 900.0,
+   "y": 700.0,
+   "binolar": 6,
+   "tri": 3994
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_4",
+   "x": 900.0,
+   "y": 900.0,
+   "binolar": 12,
+   "tri": 3675
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_5",
+   "x": 900.0,
+   "y": 1100.0,
+   "binolar": 11,
+   "tri": 2916
+  },
+  {
+   "nom": "SM_Shahar_farhod_4_6",
+   "x": 900.0,
+   "y": 1300.0,
+   "binolar": 1,
+   "tri": 542
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_0",
+   "x": 1100.0,
+   "y": 100.0,
+   "binolar": 7,
+   "tri": 3023
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_1",
+   "x": 1100.0,
+   "y": 300.0,
+   "binolar": 6,
+   "tri": 1867
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_2",
+   "x": 1100.0,
+   "y": 500.0,
+   "binolar": 8,
+   "tri": 2249
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_3",
+   "x": 1100.0,
+   "y": 700.0,
+   "binolar": 9,
+   "tri": 1695
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_4",
+   "x": 1100.0,
+   "y": 900.0,
+   "binolar": 12,
+   "tri": 3717
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_5",
+   "x": 1100.0,
+   "y": 1100.0,
+   "binolar": 9,
+   "tri": 2202
+  },
+  {
+   "nom": "SM_Shahar_farhod_5_6",
+   "x": 1100.0,
+   "y": 1300.0,
+   "binolar": 3,
+   "tri": 615
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_0",
+   "x": 1300.0,
+   "y": 100.0,
+   "binolar": 7,
+   "tri": 1090
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_1",
+   "x": 1300.0,
+   "y": 300.0,
+   "binolar": 4,
+   "tri": 1616
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_2",
+   "x": 1300.0,
+   "y": 500.0,
+   "binolar": 2,
+   "tri": 976
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_3",
+   "x": 1300.0,
+   "y": 700.0,
+   "binolar": 3,
+   "tri": 1142
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_4",
+   "x": 1300.0,
+   "y": 900.0,
+   "binolar": 2,
+   "tri": 252
+  },
+  {
+   "nom": "SM_Shahar_farhod_6_5",
+   "x": 1300.0,
+   "y": 1100.0,
+   "binolar": 7,
+   "tri": 1141
+  }
+ ],
+ "maxsus": [
+  {
+   "nom": "Choʻpon ota maqbarasi",
+   "asset": "/Game/Bozor/Shahar/Maqbara/SM_ChoponOta",
+   "x": 147.3,
+   "y": 20.0,
+   "burilish": 107.9
+  }
+ ]
+}

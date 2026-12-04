@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="uz">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gulzor mahallasi — besh rakurs</title>
+<style>
+:root { color-scheme: light; font-family: Inter, "Segoe UI", sans-serif; color:#182c27; background:#f6f5ef; }
+* { box-sizing:border-box; }
+body { margin:0; }
+main { width:min(1510px,100%); margin:auto; padding:24px clamp(17px,4vw,64px) 42px; }
+header, .building { display:flex; align-items:baseline; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+header { padding-bottom:20px; border-bottom:1px solid #c9d1c9; }
+h1, h2, p { margin:0; }
+h1 { font-size:clamp(26px,4vw,44px); letter-spacing:-.045em; line-height:1.05; }
+h2 { font-size:clamp(22px,3vw,32px); letter-spacing:-.03em; }
+.lead,.meta { color:#475d55; font-size:.91rem; line-height:1.5; }
+.layout { display:grid; grid-template-columns:242px minmax(0,1fr); gap:clamp(18px,3vw,40px); padding-top:22px; }
+aside { min-width:0; }
+input { width:100%; border:1px solid #aab8ad; background:#fffdf8; color:inherit; padding:11px 10px; border-radius:6px; font:inherit; }
+nav { display:grid; align-content:start; gap:4px; margin-top:10px; padding-right:6px; max-height:72vh; overflow:auto; }
+button,.view { color:inherit; font:inherit; }
+button { border:0; background:none; text-align:left; cursor:pointer; }
+nav button { display:grid; grid-template-columns:36px auto; gap:8px; padding:8px; border-radius:5px; line-height:1.25; }
+nav button:hover { background:#e7ede5; }
+nav button[aria-current="true"] { background:#183f35; color:#fffdf8; }
+.id { font-size:.76rem; font-variant-numeric:tabular-nums; letter-spacing:.04em; color:inherit; opacity:.82; padding-top:2px; }
+.building { margin-bottom:16px; }
+.reference { margin:0 0 16px; line-height:1.55; }
+.photos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+figure { padding:0; margin:0; border:1px solid #c4cdc4; border-radius:8px; overflow:hidden; background:#fffdf8; }
+figure button { display:block; width:100%; padding:0; }
+img { width:100%; height:auto; aspect-ratio:3/2; display:block; background:#c8ccca; }
+figcaption { padding:9px 10px; display:flex; justify-content:space-between; gap:6px; align-items:baseline; font-size:.88rem; }
+a { color:#255b49; text-underline-offset:3px; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid #a56022; outline-offset:2px; }
+dialog { border:1px solid #bac8bf; border-radius:10px; padding:12px; background:#f6f5ef; color:inherit; width:min(760px, 95vw); }
+dialog::backdrop { background:#10211dc4; }
+dialog .close { display:flex; justify-content:space-between; align-items:center; margin:2px 0 8px; }
+.close button { border:1px solid #bcc9bf; border-radius:4px; padding:4px 10px; }
+@media(max-width:850px) { .layout { grid-template-columns:186px minmax(0,1fr); gap:14px; } .photos { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:570px) { .layout { grid-template-columns:1fr; } nav { max-height:155px; grid-template-columns:1fr 1fr; } figcaption { font-size:.78rem; padding:6px; } }
+</style>
+<main>
+  <header>
+    <div><h1>Gulzor binolari</h1><p class="lead">38 obyekt · 190 rasm</p></div>
+    <p class="lead">Toshkentdagi real namunalarga asoslangan Gulzor maketlari.</p>
+  </header>
+  <div class="layout">
+    <aside>
+      <input id="query" type="search" aria-label="Bino qidirish" placeholder="Raqam, nom yoki tur">
+      <nav id="buildings" aria-label="Binolar ro‘yxati"></nav>
+    </aside>
+    <section aria-label="Bino rasmlari">
+      <div class="building"><h2 id="title"></h2><p id="meta" class="meta"></p></div>
+      <p id="reference" class="meta reference"></p>
+      <div class="photos" id="photos"></div>
+    </section>
+  </div>
+</main>
+<dialog id="zoom">
+  <div class="close"><b id="zoom-title"></b><form method="dialog"><button aria-label="Rasmni yopish">Yopish</button></form></div>
+  <img id="zoom-image" alt="">
+</dialog>
+<script type="application/json" id="data">{"records":[["M01","Avtobus bekati (bozorga)","Transport",1],["M02","Hovli uy","Hovli uy",1],["M03","Hovli uy","Hovli uy",1],["M04","Hovli uy","Hovli uy",1],["M05","Hovli uy","Hovli uy",1],["M06","Hovli uy","Hovli uy",1],["M07","Hovli uy","Hovli uy",1],["M08","Meva rastasi (ko'cha)","Savdo",1],["M09","Non do'koni (tandir)","Ovqatlanish",1],["M10","Gazeta va kiosk","Savdo",1],["M11","Oila market","Savdo",1],["M12","Sardor market","Savdo",1],["M13","Baraka supermarket","Savdo",1],["M14","Shifo dorixona","Sog'liqni saqlash",1],["M15","Ijaraga beriladigan do'kon","Bo'sh joy",1],["M16","Bolaning uyi","Ko'p qavatli uy",5],["M17","Ko'p qavatli uy","Ko'p qavatli uy",5],["M18","Ko'p qavatli uy","Ko'p qavatli uy",4],["M19","Ko'p qavatli uy","Ko'p qavatli uy",4],["M20","Ko'p qavatli uy","Ko'p qavatli uy",5],["M21","Ko'p qavatli uy","Ko'p qavatli uy",5],["M22","Ko'p qavatli uy","Ko'p qavatli uy",4],["M23","Ko'p qavatli uy","Ko'p qavatli uy",4],["M24","Ko'p qavatli uy","Ko'p qavatli uy",4],["M25","Ko'p qavatli uy","Ko'p qavatli uy",4],["M26","Ko'p qavatli uy","Ko'p qavatli uy",4],["M27","Ko'p qavatli uy","Ko'p qavatli uy",4],["M28","Ko'p qavatli uy","Ko'p qavatli uy",4],["M29","Ko'p qavatli uy","Ko'p qavatli uy",4],["M30","Ko'p qavatli uy","Ko'p qavatli uy",4],["M31","Qo'shni xola uyi","Ko'p qavatli uy",5],["M32","Panel uy 1","Ko'p qavatli uy",5],["M33","Panel uy 2","Ko'p qavatli uy",5],["M34","Panel uy 3","Ko'p qavatli uy",5],["M35","12-maktab","Ta'lim",2],["M36","Gulzor choyxonasi","Ovqatlanish",1],["M37","Gulzor MFY va masjid","Mahalla va davlat",1],["M38","Garajlar","Yordamchi bino",1]],"views":[["old","Old"],["orqa","Orqa"],["ong","O‘ng"],["chap","Chap"],["tepa","Tepa"]],"folder":"Beshta_rakurs","references":{"M01":["Chorsu avtobus bekati","https://commons.wikimedia.org/wiki/File:Chorsu_market_bus_stop.jpg","Uzun soyabon, orqa to‘siq, o‘rindiq va yo‘nalish axboroti."],"M02":["Eski Toshkent hovlilari, UNESCO","https://whc.unesco.org/en/tentativelists/6578/","Ko‘cha tomoni yopiq, asosiy derazalar va ayvon ichki hovliga qaraydi."],"M03":["Eski Toshkent hovlilari, UNESCO","https://whc.unesco.org/en/tentativelists/6578/","Ko‘cha tomoni yopiq, asosiy derazalar va ayvon ichki hovliga qaraydi."],"M07":["Eski Toshkent hovlilari, UNESCO","https://whc.unesco.org/en/tentativelists/6578/","Ko‘cha tomoni yopiq, asosiy derazalar va ayvon ichki hovliga qaraydi."],"M04":["Shayxontohur va Olmazor mahalla ko‘chalari","https://bayram-film.uz/locations-tashkent-en.html","Suvalgan ko‘cha devori, ikki tabaqali darvoza va ichkariga qaragan fasad."],"M05":["Shayxontohur va Olmazor mahalla ko‘chalari","https://bayram-film.uz/locations-tashkent-en.html","Suvalgan ko‘cha devori, ikki tabaqali darvoza va ichkariga qaragan fasad."],"M06":["Shayxontohur va Olmazor mahalla ko‘chalari","https://bayram-film.uz/locations-tashkent-en.html","Suvalgan ko‘cha devori, ikki tabaqali darvoza va ichkariga qaragan fasad."],"M08":["Chorsu mevasi va quruq meva rastalari","https://commons.wikimedia.org/wiki/File:078_Eski_Juva_Bozori,_mercat_cobert_de_Chorsu_(Taixkent),_fruita_seca.jpg","Ochiq savdo tomoni, tokchadagi ajratilgan mahsulot va soyabon."],"M09":["Chorsu tandir nonvoyxonasi","https://commons.wikimedia.org/wiki/Category:Chorsu_Bazaar_tandoor_bakery","Non savdosi uchun alohida old qism, yon tomonda o‘choq mo‘risi."],"M10":["Toshkent ‘Matbuot’ kiosklari","https://yandex.uz/maps/10335/tashkent/category/newsagents/184105888/?lang=ru","Kichik metall kiosk, peshlavha va keng savdo oynasi."],"M11":["Oila Market, Chilonzor 5-mavze, 19","https://yandex.com/maps/org/oila_market/237280074825/","Kichik mahalla marketiga xos ko‘cha tomondagi vitrina va peshlavha."],"M12":["Mini Market, Chilonzor 17-mavze, 31","https://yandex.com/maps/org/mini_market/158073173467/","Ko‘cha sathida savdo kirishi, vitrina yoki metall yopqich."],"M15":["Mini Market, Chilonzor 17-mavze, 31","https://yandex.com/maps/org/mini_market/158073173467/","Ko‘cha sathida savdo kirishi, vitrina yoki metall yopqich."],"M13":["Korzinka, Chilonzor 10-mavze, 20/1","https://yandex.com/maps/10335/tashkent/house/10_chilonzor_mavzesi_20_1/YkAYdw5mSUcEQFprfX55cXtmbQ%3D%3D/inside/","Oynali savdo fasadi va alohida orqa yuk tushirish kirishi."],"M14":["999 dorixona, Chilonzor 16-mavze, 15","https://yandex.com/maps/org/apteka_999/1721918304/","Ko‘cha tomondagi dorixona vitrinasiga yashil xoch qo‘shildi."],"M16":["Chilonzordagi besh qavatli panel uy","https://podrobno.uz/cat/obchestvo/budem-li-my-platit-bolshe-khoki/","Panel choklari, turlicha yopilgan balkonlar, zinapoya oynasi va baland sokol."],"M17":["Chilonzordagi besh qavatli panel uy","https://podrobno.uz/cat/obchestvo/budem-li-my-platit-bolshe-khoki/","Panel choklari, turlicha yopilgan balkonlar, zinapoya oynasi va baland sokol."],"M20":["Chilonzordagi besh qavatli panel uy","https://podrobno.uz/cat/obchestvo/budem-li-my-platit-bolshe-khoki/","Panel choklari, turlicha yopilgan balkonlar, zinapoya oynasi va baland sokol."],"M32":["Chilonzordagi besh qavatli panel uy","https://podrobno.uz/cat/obchestvo/budem-li-my-platit-bolshe-khoki/","Panel choklari, turlicha yopilgan balkonlar, zinapoya oynasi va baland sokol."],"M21":["Chilonzordagi besh qavatli turar joy qatori","https://fergana.agency/news/120968/","Yopiq va ochiq balkonlar, teksturali panel, kam derazali yon devorlar."],"M31":["Chilonzordagi besh qavatli turar joy qatori","https://fergana.agency/news/120968/","Yopiq va ochiq balkonlar, teksturali panel, kam derazali yon devorlar."],"M33":["Chilonzordagi besh qavatli turar joy qatori","https://fergana.agency/news/120968/","Yopiq va ochiq balkonlar, teksturali panel, kam derazali yon devorlar."],"M34":["Chilonzordagi besh qavatli turar joy qatori","https://fergana.agency/news/120968/","Yopiq va ochiq balkonlar, teksturali panel, kam derazali yon devorlar."],"M18":["Chilonzor 1-mavze arxiv suratlari","https://mytashkent.uz/2023/02/19/pervyj-kvartal-chilanzara-1958-1959-gody/","To‘rt qavatli g‘ishtli fasad va ochiq metall panjarali balkonlar."],"M22":["Chilonzor 1-mavze arxiv suratlari","https://mytashkent.uz/2023/02/19/pervyj-kvartal-chilanzara-1958-1959-gody/","To‘rt qavatli g‘ishtli fasad va ochiq metall panjarali balkonlar."],"M24":["Chilonzor 1-mavze arxiv suratlari","https://mytashkent.uz/2023/02/19/pervyj-kvartal-chilanzara-1958-1959-gody/","To‘rt qavatli g‘ishtli fasad va ochiq metall panjarali balkonlar."],"M28":["Chilonzor 1-mavze arxiv suratlari","https://mytashkent.uz/2023/02/19/pervyj-kvartal-chilanzara-1958-1959-gody/","To‘rt qavatli g‘ishtli fasad va ochiq metall panjarali balkonlar."],"M19":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M23":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M25":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M26":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M27":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M29":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M30":["Chilonzor 11-mavze turar joyi, Docomomo","https://docomomojournal.com/index.php/journal/article/download/582/462/1653#page=3","To‘rt qavatning deraza ritmi, kirish va zinapoya qatorining turar joy fasadidan ajralishi."],"M35":["158-maktab, Abdurauf Fitrat mahallasi","https://yandex.uz/maps/org/158_maktab/22282926821/panorama/","Asosiy kirish ta’kidlangan, uzun sinf fasadi ritmli derazalar bilan ishlangan."],"M36":["Chorsu yonidagi choyxona","https://bayram-film.uz/locations-tashkent-en.html","Soyali kirish, yog‘och ustunlar va keng ayvon."],"M37":["Islom ota masjidi, Jo‘rabek mahallasi","https://muslim.uz/uz/e/post/39150-islom-ota-jome-masjidi-ochildi-fotolavhalar","Ravoqli kirish va gumbaz mahalla miqyosidagi loyiha hajmiga moslashtirildi."],"M38":["Yakkatutdagi Tag Garage","https://yandex.com/maps/org/tag_garage/28854757733/","Mustaqil metall darvozalar va alohida tom qoplamali xizmat bokslar."]}}</script>
+<script>
+const data = JSON.parse(document.querySelector("#data").textContent);
+const nav = document.querySelector("#buildings");
+const photos = document.querySelector("#photos");
+const query = document.querySelector("#query");
+const modal = document.querySelector("#zoom");
+const clean = value => value.toLowerCase().replace(/['’‘ʻ]/g, "");
+let active = data.records[0][0];
+
+function showImages() {
+  const [id, name, group, stories] = data.records.find(record => record[0] === active);
+  document.querySelector("#title").textContent = id + " · " + name;
+  document.querySelector("#meta").textContent = [group, group === "Transport" ? "" : stories + " qavat"].filter(Boolean).join(" · ");
+  const [referenceName, referenceUrl, detail] = data.references[id];
+  const reference = document.createElement("a");
+  reference.href = referenceUrl;
+  reference.target = "_blank";
+  reference.rel = "noopener noreferrer";
+  reference.textContent = referenceName;
+  document.querySelector("#reference").replaceChildren(detail, " Namuna — ", reference);
+  photos.replaceChildren(...data.views.map(([key, label]) => {
+    const source = data.folder + "/" + id + "/" + id + "_" + key + ".jpg";
+    const description = name + " — " + label.toLowerCase() + " ko‘rinish";
+    const figure = document.createElement("figure");
+    const open = document.createElement("button");
+    const image = new Image(720, 480);
+    image.src = source;
+    image.alt = description;
+    open.append(image);
+    open.addEventListener("click", () => {
+      document.querySelector("#zoom-title").textContent = id + " · " + description;
+      const large = document.querySelector("#zoom-image");
+      large.src = source;
+      large.alt = description;
+      modal.showModal();
+    });
+    const caption = document.createElement("figcaption");
+    const title = document.createElement("strong");
+    title.textContent = label;
+    const save = document.createElement("a");
+    save.href = source;
+    save.download = id + "_" + key + ".jpg";
+    save.textContent = "JPG";
+    save.setAttribute("aria-label", label + " rasmini yuklash");
+    caption.append(title, save);
+    figure.append(open, caption);
+    return figure;
+  }));
+}
+
+function showList() {
+  const needle = clean(query.value.trim());
+  const found = data.records.filter(([id,name,type]) => clean(id + " " + name + " " + type).includes(needle));
+  const items = found.map(([id, name]) => {
+    const button = document.createElement("button");
+    button.setAttribute("aria-current", String(active === id));
+    const number = document.createElement("span");
+    number.textContent = id;
+    number.className = "id";
+    const label = document.createElement("span");
+    label.textContent = name;
+    button.append(number, label);
+    button.addEventListener("click", () => {
+      nav.querySelector('[aria-current="true"]')?.setAttribute("aria-current", "false");
+      button.setAttribute("aria-current", "true");
+      active = id;
+      showImages();
+    });
+    return button;
+  });
+  if (!items.length) {
+    const empty = document.createElement("p");
+    empty.className = "meta";
+    empty.textContent = "Bino topilmadi.";
+    items.push(empty);
+  }
+  nav.replaceChildren(...items);
+}
+
+query.addEventListener("input", showList);
+showList();
+showImages();
+</script>
+</html>

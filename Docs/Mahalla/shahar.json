@@ -1,0 +1,2993 @@
+{
+ "hudud": "mahalla",
+ "nom": "Gulzor mahallasi",
+ "shahar": "Toshkent",
+ "tuman": "Shahar ichidagi xayoliy mahalla",
+ "olcham_m": [
+  300,
+  260
+ ],
+ "manba": "Loyihalangan (real joy emas)",
+ "osm_sana": "",
+ "izoh": "Koordinatalar metrda, (0,0) shimoli-g'arb. Unreal: X=x*100, Y=y*100 sm.",
+ "turlar": {
+  "turar": "Hovli uy",
+  "kopqavat": "Ko'p qavatli uy",
+  "savdo": "Savdo",
+  "ovqat": "Ovqatlanish",
+  "talim": "Ta'lim",
+  "sogliq": "Sog'liqni saqlash",
+  "davlat": "Mahalla va davlat",
+  "madaniyat": "Din va madaniyat",
+  "transport": "Transport",
+  "yordamchi": "Yordamchi bino",
+  "nomalum": "Bo'sh joy"
+ },
+ "kochalar": [
+  {
+   "nom": "Navro'z ko'chasi",
+   "sinf": "magistral",
+   "en": 16,
+   "chiziq": [
+    [
+     0,
+     130
+    ],
+    [
+     300,
+     130
+    ]
+   ]
+  },
+  {
+   "nom": "Gulzor tor ko'chasi",
+   "sinf": "tor",
+   "en": 6,
+   "chiziq": [
+    [
+     48,
+     138
+    ],
+    [
+     48,
+     178
+    ],
+    [
+     45,
+     198
+    ],
+    [
+     48,
+     212
+    ],
+    [
+     48,
+     260
+    ]
+   ]
+  },
+  {
+   "nom": "Gulzor 1-tor",
+   "sinf": "tor",
+   "en": 5,
+   "chiziq": [
+    [
+     0,
+     212
+    ],
+    [
+     48,
+     212
+    ],
+    [
+     88,
+     211
+    ],
+    [
+     117,
+     215
+    ],
+    [
+     150,
+     212
+    ]
+   ]
+  },
+  {
+   "nom": "Maktab yo'li",
+   "sinf": "kocha",
+   "en": 9,
+   "chiziq": [
+    [
+     150,
+     0
+    ],
+    [
+     150,
+     122
+    ]
+   ]
+  },
+  {
+   "nom": "Bog'bon tor ko'chasi",
+   "sinf": "tor",
+   "en": 5.5,
+   "chiziq": [
+    [
+     250,
+     0
+    ],
+    [
+     250,
+     47
+    ],
+    [
+     246,
+     69
+    ],
+    [
+     251,
+     93
+    ],
+    [
+     250,
+     122
+    ]
+   ]
+  },
+  {
+   "nom": "Dvor yo'lagi",
+   "sinf": "xizmat",
+   "en": 5,
+   "chiziq": [
+    [
+     80,
+     122
+    ],
+    [
+     80,
+     40
+    ]
+   ]
+  },
+  {
+   "nom": "Avtoturargohga kirish",
+   "sinf": "xizmat",
+   "en": 5,
+   "chiziq": [
+    [
+     284,
+     138
+    ],
+    [
+     284,
+     151
+    ]
+   ]
+  },
+  {
+   "nom": "Maktab darvozasiga yo'lak",
+   "sinf": "piyoda",
+   "en": 2.3,
+   "chiziq": [
+    [
+     145.5,
+     28
+    ],
+    [
+     140,
+     28
+    ]
+   ]
+  },
+  {
+   "nom": "Mahalla bog'iga yo'lak",
+   "sinf": "piyoda",
+   "en": 2.4,
+   "chiziq": [
+    [
+     150,
+     212
+    ],
+    [
+     160,
+     212
+    ],
+    [
+     176,
+     217
+    ],
+    [
+     190,
+     234
+    ],
+    [
+     220,
+     240
+    ]
+   ]
+  },
+  {
+   "nom": "Bekat bilan supermarket o'rtasidagi yo'lak",
+   "sinf": "piyoda",
+   "en": 2.3,
+   "chiziq": [
+    [
+     265,
+     139
+    ],
+    [
+     265,
+     142
+    ],
+    [
+     238,
+     142
+    ],
+    [
+     236,
+     145
+    ]
+   ]
+  },
+  {
+   "nom": "Do'konlar oldidagi piyoda yo'lagi",
+   "sinf": "piyoda",
+   "en": 2.3,
+   "chiziq": [
+    [
+     52,
+     139
+    ],
+    [
+     129,
+     139
+    ],
+    [
+     142,
+     138.9
+    ],
+    [
+     168,
+     139
+    ],
+    [
+     183,
+     138.9
+    ]
+   ]
+  }
+ ],
+ "hududlar": [
+  {
+   "tur": "park",
+   "nom": "Ko'kalamzor bolalar maydonchasi",
+   "p": [
+    [
+     200,
+     25
+    ],
+    [
+     240,
+     25
+    ],
+    [
+     240,
+     65
+    ],
+    [
+     200,
+     65
+    ]
+   ]
+  },
+  {
+   "tur": "maydon",
+   "nom": "Bolalar o'yin maydonchasi",
+   "p": [
+    [
+     208,
+     33
+    ],
+    [
+     232,
+     33
+    ],
+    [
+     232,
+     55
+    ],
+    [
+     208,
+     55
+    ]
+   ]
+  },
+  {
+   "tur": "park",
+   "nom": "Panel uylar hovlisi (dvor)",
+   "p": [
+    [
+     10,
+     38
+    ],
+    [
+     72,
+     38
+    ],
+    [
+     72,
+     52
+    ],
+    [
+     10,
+     52
+    ]
+   ]
+  },
+  {
+   "tur": "park",
+   "nom": "Panel uylar orasidagi yashil hovli",
+   "p": [
+    [
+     12,
+     73
+    ],
+    [
+     68,
+     73
+    ],
+    [
+     68,
+     82
+    ],
+    [
+     12,
+     82
+    ]
+   ]
+  },
+  {
+   "tur": "maydon",
+   "nom": "Maktab stadioni",
+   "p": [
+    [
+     90,
+     55
+    ],
+    [
+     140,
+     55
+    ],
+    [
+     140,
+     95
+    ],
+    [
+     90,
+     95
+    ]
+   ]
+  },
+  {
+   "tur": "park",
+   "nom": "Mahalla bog'i",
+   "p": [
+    [
+     160,
+     195
+    ],
+    [
+     230,
+     195
+    ],
+    [
+     230,
+     250
+    ],
+    [
+     160,
+     250
+    ]
+   ]
+  },
+  {
+   "tur": "turargoh",
+   "nom": "Supermarket avtoturargohi",
+   "p": [
+    [
+     240,
+     140
+    ],
+    [
+     295,
+     140
+    ],
+    [
+     295,
+     185
+    ],
+    [
+     240,
+     185
+    ]
+   ]
+  }
+ ],
+ "binolar": [
+  {
+   "osm": "m001",
+   "nom": "Avtobus bekati (bozorga)",
+   "tur": "transport",
+   "vazifa": "Bekat",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 42,
+   "x": 277.0,
+   "y": 119.5,
+   "manzil": "Navro'z ko'chasi",
+   "ichida": [
+    "Bozorga borish: avtobusga chiqiladi -> alohida Bozor xaritasi",
+    "Bozordan qaytish: shu bekatda tushiladi",
+    "O'yin kirishi (avtobusdan tushish)"
+   ],
+   "p": [
+    [
+     270,
+     118
+    ],
+    [
+     284,
+     118
+    ],
+    [
+     284,
+     121
+    ],
+    [
+     270,
+     121
+    ]
+   ],
+   "id": "M01"
+  },
+  {
+   "osm": "m002",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 103,
+   "x": 207.0,
+   "y": 81.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     200,
+     75
+    ],
+    [
+     214,
+     75
+    ],
+    [
+     214,
+     80.3
+    ],
+    [
+     204.3,
+     80.3
+    ],
+    [
+     204.3,
+     87
+    ],
+    [
+     200,
+     87
+    ]
+   ],
+   "id": "M02",
+   "uchastka": [
+    [
+     200,
+     75
+    ],
+    [
+     214,
+     75
+    ],
+    [
+     214,
+     87
+    ],
+    [
+     200,
+     87
+    ]
+   ]
+  },
+  {
+   "osm": "m003",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 132,
+   "x": 227.0,
+   "y": 98.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     220,
+     92
+    ],
+    [
+     234,
+     92
+    ],
+    [
+     234,
+     104
+    ],
+    [
+     229.7,
+     104
+    ],
+    [
+     229.7,
+     97.3
+    ],
+    [
+     224.3,
+     97.3
+    ],
+    [
+     224.3,
+     104
+    ],
+    [
+     220,
+     104
+    ]
+   ],
+   "id": "M03",
+   "uchastka": [
+    [
+     220,
+     92
+    ],
+    [
+     234,
+     92
+    ],
+    [
+     234,
+     104
+    ],
+    [
+     220,
+     104
+    ]
+   ]
+  },
+  {
+   "osm": "m004",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 168,
+   "x": 267.0,
+   "y": 26.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     260,
+     20
+    ],
+    [
+     274,
+     20
+    ],
+    [
+     274,
+     32
+    ],
+    [
+     260,
+     32
+    ]
+   ],
+   "id": "M04"
+  },
+  {
+   "osm": "m005",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 168,
+   "x": 267.0,
+   "y": 51.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     260,
+     45
+    ],
+    [
+     274,
+     45
+    ],
+    [
+     274,
+     57
+    ],
+    [
+     260,
+     57
+    ]
+   ],
+   "id": "M05"
+  },
+  {
+   "osm": "m006",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 103,
+   "x": 282.0,
+   "y": 76.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     289,
+     82
+    ],
+    [
+     284.7,
+     82
+    ],
+    [
+     284.7,
+     75.3
+    ],
+    [
+     275,
+     75.3
+    ],
+    [
+     275,
+     70
+    ],
+    [
+     289,
+     70
+    ]
+   ],
+   "id": "M06",
+   "uchastka": [
+    [
+     275,
+     70
+    ],
+    [
+     289,
+     70
+    ],
+    [
+     289,
+     82
+    ],
+    [
+     275,
+     82
+    ]
+   ]
+  },
+  {
+   "osm": "m007",
+   "nom": "",
+   "tur": "turar",
+   "vazifa": "Hovli uy",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 103,
+   "x": 282.0,
+   "y": 98.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     275,
+     92
+    ],
+    [
+     289,
+     92
+    ],
+    [
+     289,
+     97.3
+    ],
+    [
+     279.3,
+     97.3
+    ],
+    [
+     279.3,
+     104
+    ],
+    [
+     275,
+     104
+    ]
+   ],
+   "id": "M07",
+   "uchastka": [
+    [
+     275,
+     92
+    ],
+    [
+     289,
+     92
+    ],
+    [
+     289,
+     104
+    ],
+    [
+     275,
+     104
+    ]
+   ]
+  },
+  {
+   "osm": "m008",
+   "nom": "Meva rastasi (ko'cha)",
+   "tur": "savdo",
+   "vazifa": "Ko'cha rastasi",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 32,
+   "x": 164.0,
+   "y": 120.0,
+   "manzil": "",
+   "ichida": [
+    "1-bosqichdan: xarid, savdolashsa bo'ladi"
+   ],
+   "p": [
+    [
+     160,
+     118
+    ],
+    [
+     168,
+     118
+    ],
+    [
+     168,
+     122
+    ],
+    [
+     160,
+     122
+    ]
+   ],
+   "id": "M08"
+  },
+  {
+   "osm": "m009",
+   "nom": "Non do'koni (tandir)",
+   "tur": "ovqat",
+   "vazifa": "Nonvoyxona",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 120,
+   "x": 178.0,
+   "y": 113.0,
+   "manzil": "",
+   "ichida": [
+    "1-bosqichdan: xarid, savdolashsa bo'ladi",
+    "Issiq non, patir"
+   ],
+   "p": [
+    [
+     172,
+     108
+    ],
+    [
+     184,
+     108
+    ],
+    [
+     184,
+     118
+    ],
+    [
+     172,
+     118
+    ]
+   ],
+   "id": "M09"
+  },
+  {
+   "osm": "m010",
+   "nom": "Gazeta va kiosk",
+   "tur": "savdo",
+   "vazifa": "Kiosk",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 20,
+   "x": 122.5,
+   "y": 120.0,
+   "manzil": "",
+   "ichida": [
+    "1-bosqichdan: xarid, savdolashsa bo'ladi"
+   ],
+   "p": [
+    [
+     120,
+     118
+    ],
+    [
+     125,
+     118
+    ],
+    [
+     125,
+     122
+    ],
+    [
+     120,
+     122
+    ]
+   ],
+   "id": "M10"
+  },
+  {
+   "osm": "m011",
+   "nom": "Oila market",
+   "tur": "savdo",
+   "vazifa": "Mini-market",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 280,
+   "x": 70.0,
+   "y": 149.0,
+   "manzil": "Gulzor ko'chasi burchagi",
+   "ichida": [
+    "1-bosqichdan: xarid (narx belgilangan, ozgina chegirma)",
+    "11-bosqichdan: sotuvchi bo'lib ishlash"
+   ],
+   "p": [
+    [
+     60,
+     142
+    ],
+    [
+     80,
+     142
+    ],
+    [
+     80,
+     156
+    ],
+    [
+     60,
+     156
+    ]
+   ],
+   "id": "M11"
+  },
+  {
+   "osm": "m012",
+   "nom": "Sardor market",
+   "tur": "savdo",
+   "vazifa": "Mini-market",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 352,
+   "x": 131.0,
+   "y": 106.0,
+   "manzil": "",
+   "ichida": [
+    "1-bosqichdan: xarid (narx belgilangan, ozgina chegirma)",
+    "11-bosqichdan: sotuvchi bo'lib ishlash"
+   ],
+   "p": [
+    [
+     120,
+     98
+    ],
+    [
+     142,
+     98
+    ],
+    [
+     142,
+     114
+    ],
+    [
+     120,
+     114
+    ]
+   ],
+   "id": "M12"
+  },
+  {
+   "osm": "m013",
+   "nom": "Baraka supermarket",
+   "tur": "savdo",
+   "vazifa": "Supermarket",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 1750,
+   "x": 210.0,
+   "y": 157.5,
+   "manzil": "",
+   "ichida": [
+    "1-bosqichdan: xarid (savdolashib bo'lmaydi, aksiya va chegirmalar)",
+    "11-bosqichdan: kassir / javon to'ldiruvchi"
+   ],
+   "p": [
+    [
+     185,
+     140
+    ],
+    [
+     235,
+     140
+    ],
+    [
+     235,
+     175
+    ],
+    [
+     185,
+     175
+    ]
+   ],
+   "id": "M13"
+  },
+  {
+   "osm": "m014",
+   "nom": "Shifo dorixona",
+   "tur": "sogliq",
+   "vazifa": "Dorixona",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 192,
+   "x": 153.0,
+   "y": 146.0,
+   "manzil": "",
+   "ichida": [
+    "Ro'yxatdagi dorilar (retsept bilan)",
+    "11-bosqichdan: apteka yordamchisi bo'lib ishlash"
+   ],
+   "p": [
+    [
+     145,
+     140
+    ],
+    [
+     161,
+     140
+    ],
+    [
+     161,
+     152
+    ],
+    [
+     145,
+     152
+    ]
+   ],
+   "id": "M14"
+  },
+  {
+   "osm": "m015",
+   "nom": "Ijaraga beriladigan do'kon",
+   "tur": "nomalum",
+   "vazifa": "Bo'sh do'kon joyi",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 280,
+   "x": 105.0,
+   "y": 149.0,
+   "manzil": "Navro'z ko'chasi",
+   "ichida": [
+    "Yakuniy bosqich: ota-onasi bilan o'z do'konini ochadi",
+    "Ta'mir, javon, mol olib kelish, narx qo'yish"
+   ],
+   "p": [
+    [
+     95,
+     142
+    ],
+    [
+     115,
+     142
+    ],
+    [
+     115,
+     156
+    ],
+    [
+     95,
+     156
+    ]
+   ],
+   "id": "M15"
+  },
+  {
+   "osm": "m016",
+   "nom": "Bolaning uyi",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy (o'yinchi xonadoni)",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 208,
+   "x": 63.0,
+   "y": 174.5,
+   "manzil": "Gulzor tor ko'chasi, 7-uy",
+   "ichida": [
+    "Ota-onasi xarid ro'yxatini beradi",
+    "Har bosqich shu yerda boshlanadi va tugaydi"
+   ],
+   "p": [
+    [
+     55,
+     168
+    ],
+    [
+     71,
+     168
+    ],
+    [
+     71,
+     181
+    ],
+    [
+     55,
+     181
+    ]
+   ],
+   "id": "M16"
+  },
+  {
+   "osm": "m017",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 168,
+   "x": 62.0,
+   "y": 194.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     55,
+     188
+    ],
+    [
+     69,
+     188
+    ],
+    [
+     69,
+     200
+    ],
+    [
+     55,
+     200
+    ]
+   ],
+   "id": "M17"
+  },
+  {
+   "osm": "m018",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 62.0,
+   "y": 228.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     55,
+     222
+    ],
+    [
+     69,
+     222
+    ],
+    [
+     69,
+     234
+    ],
+    [
+     55,
+     234
+    ]
+   ],
+   "id": "M18"
+  },
+  {
+   "osm": "m019",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 62.0,
+   "y": 246.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     55,
+     240
+    ],
+    [
+     69,
+     240
+    ],
+    [
+     69,
+     252
+    ],
+    [
+     55,
+     252
+    ]
+   ],
+   "id": "M19"
+  },
+  {
+   "osm": "m020",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 168,
+   "x": 29.0,
+   "y": 156.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     22,
+     150
+    ],
+    [
+     36,
+     150
+    ],
+    [
+     36,
+     162
+    ],
+    [
+     22,
+     162
+    ]
+   ],
+   "id": "M20"
+  },
+  {
+   "osm": "m021",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 168,
+   "x": 29.0,
+   "y": 176.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     22,
+     170
+    ],
+    [
+     36,
+     170
+    ],
+    [
+     36,
+     182
+    ],
+    [
+     22,
+     182
+    ]
+   ],
+   "id": "M21"
+  },
+  {
+   "osm": "m022",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 29.0,
+   "y": 196.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     22,
+     190
+    ],
+    [
+     36,
+     190
+    ],
+    [
+     36,
+     202
+    ],
+    [
+     22,
+     202
+    ]
+   ],
+   "id": "M22"
+  },
+  {
+   "osm": "m023",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 29.0,
+   "y": 228.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     22,
+     222
+    ],
+    [
+     36,
+     222
+    ],
+    [
+     36,
+     234
+    ],
+    [
+     22,
+     234
+    ]
+   ],
+   "id": "M23"
+  },
+  {
+   "osm": "m024",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 29.0,
+   "y": 246.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     22,
+     240
+    ],
+    [
+     36,
+     240
+    ],
+    [
+     36,
+     252
+    ],
+    [
+     22,
+     252
+    ]
+   ],
+   "id": "M24"
+  },
+  {
+   "osm": "m025",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 92.0,
+   "y": 228.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     85,
+     222
+    ],
+    [
+     99,
+     222
+    ],
+    [
+     99,
+     234
+    ],
+    [
+     85,
+     234
+    ]
+   ],
+   "id": "M25"
+  },
+  {
+   "osm": "m026",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 92.0,
+   "y": 246.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     85,
+     240
+    ],
+    [
+     99,
+     240
+    ],
+    [
+     99,
+     252
+    ],
+    [
+     85,
+     252
+    ]
+   ],
+   "id": "M26"
+  },
+  {
+   "osm": "m027",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 112.0,
+   "y": 228.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     105,
+     222
+    ],
+    [
+     119,
+     222
+    ],
+    [
+     119,
+     234
+    ],
+    [
+     105,
+     234
+    ]
+   ],
+   "id": "M27"
+  },
+  {
+   "osm": "m028",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 132.0,
+   "y": 228.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     125,
+     222
+    ],
+    [
+     139,
+     222
+    ],
+    [
+     139,
+     234
+    ],
+    [
+     125,
+     234
+    ]
+   ],
+   "id": "M28"
+  },
+  {
+   "osm": "m029",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 112.0,
+   "y": 246.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     105,
+     240
+    ],
+    [
+     119,
+     240
+    ],
+    [
+     119,
+     252
+    ],
+    [
+     105,
+     252
+    ]
+   ],
+   "id": "M29"
+  },
+  {
+   "osm": "m030",
+   "nom": "",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 4,
+   "maydon": 168,
+   "x": 132.0,
+   "y": 246.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     125,
+     240
+    ],
+    [
+     139,
+     240
+    ],
+    [
+     139,
+     252
+    ],
+    [
+     125,
+     252
+    ]
+   ],
+   "id": "M30"
+  },
+  {
+   "osm": "m031",
+   "nom": "Qo'shni xola uyi",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy (qo'shni xonadoni)",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 168,
+   "x": 92.0,
+   "y": 176.0,
+   "manzil": "",
+   "ichida": [
+    "Qo'shimcha topshiriqlar (kichik buyurtmalar)"
+   ],
+   "p": [
+    [
+     85,
+     170
+    ],
+    [
+     99,
+     170
+    ],
+    [
+     99,
+     182
+    ],
+    [
+     85,
+     182
+    ]
+   ],
+   "id": "M31"
+  },
+  {
+   "osm": "m032",
+   "nom": "Panel uy 1",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 806,
+   "x": 41.0,
+   "y": 26.5,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     10,
+     20
+    ],
+    [
+     72,
+     20
+    ],
+    [
+     72,
+     33
+    ],
+    [
+     10,
+     33
+    ]
+   ],
+   "id": "M32"
+  },
+  {
+   "osm": "m033",
+   "nom": "Panel uy 2",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 806,
+   "x": 41.0,
+   "y": 63.5,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     10,
+     57
+    ],
+    [
+     72,
+     57
+    ],
+    [
+     72,
+     70
+    ],
+    [
+     10,
+     70
+    ]
+   ],
+   "id": "M33"
+  },
+  {
+   "osm": "m034",
+   "nom": "Panel uy 3",
+   "tur": "kopqavat",
+   "vazifa": "Ko'p qavatli uy",
+   "aniq": true,
+   "qavat": 5,
+   "maydon": 806,
+   "x": 41.0,
+   "y": 91.5,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     10,
+     85
+    ],
+    [
+     72,
+     85
+    ],
+    [
+     72,
+     98
+    ],
+    [
+     10,
+     98
+    ]
+   ],
+   "id": "M34"
+  },
+  {
+   "osm": "m035",
+   "nom": "12-maktab",
+   "tur": "talim",
+   "vazifa": "Maktab",
+   "aniq": true,
+   "qavat": 2,
+   "maydon": 1250,
+   "x": 115.0,
+   "y": 27.5,
+   "manzil": "",
+   "ichida": [
+    "Bola o'qiydigan maktab (dam olish kunlari yopiq)"
+   ],
+   "p": [
+    [
+     90,
+     15
+    ],
+    [
+     140,
+     15
+    ],
+    [
+     140,
+     40
+    ],
+    [
+     90,
+     40
+    ]
+   ],
+   "id": "M35"
+  },
+  {
+   "osm": "m036",
+   "nom": "Gulzor choyxonasi",
+   "tur": "ovqat",
+   "vazifa": "Choyxona",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 504,
+   "x": 174.0,
+   "y": 69.0,
+   "manzil": "",
+   "ichida": [
+    "Mahalla ahli yig'iladi, yangiliklar"
+   ],
+   "p": [
+    [
+     160,
+     60
+    ],
+    [
+     188,
+     60
+    ],
+    [
+     188,
+     78
+    ],
+    [
+     160,
+     78
+    ]
+   ],
+   "id": "M36"
+  },
+  {
+   "osm": "m037",
+   "nom": "Gulzor MFY va masjid",
+   "tur": "davlat",
+   "vazifa": "Mahalla idorasi",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 450,
+   "x": 112.5,
+   "y": 189.0,
+   "manzil": "",
+   "ichida": [
+    "Mahalla raisi: do'kon ochish uchun ruxsat"
+   ],
+   "p": [
+    [
+     100,
+     180
+    ],
+    [
+     125,
+     180
+    ],
+    [
+     125,
+     198
+    ],
+    [
+     100,
+     198
+    ]
+   ],
+   "id": "M37"
+  },
+  {
+   "osm": "m038",
+   "nom": "Garajlar",
+   "tur": "yordamchi",
+   "vazifa": "Garajlar",
+   "aniq": true,
+   "qavat": 1,
+   "maydon": 400,
+   "x": 265.0,
+   "y": 204.0,
+   "manzil": "",
+   "ichida": [],
+   "p": [
+    [
+     240,
+     200
+    ],
+    [
+     290,
+     200
+    ],
+    [
+     290,
+     208
+    ],
+    [
+     240,
+     208
+    ]
+   ],
+   "id": "M38"
+  }
+ ],
+ "piyoda_otishlari": [
+  {
+   "nom": "Gulzor tor ko'chasi yonidagi piyodalar o'tishi",
+   "chiziq": [
+    [
+     52,
+     122
+    ],
+    [
+     52,
+     139
+    ]
+   ]
+  },
+  {
+   "nom": "Maktab yo'li yonidagi piyodalar o'tishi",
+   "chiziq": [
+    [
+     142,
+     122
+    ],
+    [
+     142,
+     139
+    ]
+   ]
+  },
+  {
+   "nom": "Bekat yonidagi piyodalar o'tishi",
+   "chiziq": [
+    [
+     265,
+     122
+    ],
+    [
+     265,
+     139
+    ]
+   ]
+  }
+ ],
+ "shahar_konteksti": {
+  "chegara_m": [
+   -75,
+   -70,
+   375,
+   330
+  ],
+  "kochalar": [
+   {
+    "nom": "Shahar xiyoboni",
+    "sinf": "magistral",
+    "en": 23,
+    "chiziq": [
+     [
+      -75,
+      -45
+     ],
+     [
+      -42,
+      -43
+     ],
+     [
+      39,
+      -36
+     ],
+     [
+      150,
+      -32
+     ],
+     [
+      250,
+      -35
+     ],
+     [
+      343,
+      -40
+     ],
+     [
+      375,
+      -42
+     ]
+    ],
+    "yorliq": [
+     92,
+     -34,
+     2
+    ]
+   },
+   {
+    "nom": "G'arbiy mavze ko'chasi",
+    "sinf": "kocha",
+    "en": 12,
+    "chiziq": [
+     [
+      -46,
+      -70
+     ],
+     [
+      -42,
+      -43
+     ],
+     [
+      -45,
+      40
+     ],
+     [
+      -36,
+      72
+     ],
+     [
+      -36,
+      130
+     ],
+     [
+      -31,
+      166
+     ],
+     [
+      -34,
+      212
+     ],
+     [
+      -30,
+      263
+     ],
+     [
+      -30,
+      300
+     ],
+     [
+      -22,
+      330
+     ]
+    ],
+    "yorliq": [
+     -40,
+     88,
+     90
+    ]
+   },
+   {
+    "nom": "Sharqiy mavze ko'chasi",
+    "sinf": "kocha",
+    "en": 14,
+    "chiziq": [
+     [
+      345,
+      -70
+     ],
+     [
+      343,
+      -40
+     ],
+     [
+      342,
+      49
+     ],
+     [
+      333,
+      90
+     ],
+     [
+      333,
+      130
+     ],
+     [
+      340,
+      181
+     ],
+     [
+      348,
+      226
+     ],
+     [
+      344,
+      292
+     ],
+     [
+      350,
+      330
+     ]
+    ],
+    "yorliq": [
+     339,
+     68,
+     102
+    ]
+   },
+   {
+    "nom": "Janubiy mavze ko'chasi",
+    "sinf": "tor",
+    "en": 8,
+    "chiziq": [
+     [
+      -75,
+      305
+     ],
+     [
+      -30,
+      300
+     ],
+     [
+      48,
+      294
+     ],
+     [
+      111,
+      287
+     ],
+     [
+      177,
+      286
+     ],
+     [
+      228,
+      296
+     ],
+     [
+      287,
+      298
+     ],
+     [
+      344,
+      292
+     ]
+    ],
+    "yorliq": [
+     143,
+     286,
+     0
+    ]
+   },
+   {
+    "nom": "",
+    "sinf": "magistral",
+    "en": 16,
+    "chiziq": [
+     [
+      -75,
+      132
+     ],
+     [
+      -36,
+      130
+     ],
+     [
+      0,
+      130
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "magistral",
+    "en": 16,
+    "chiziq": [
+     [
+      300,
+      130
+     ],
+     [
+      333,
+      130
+     ],
+     [
+      375,
+      135
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "kocha",
+    "en": 9,
+    "chiziq": [
+     [
+      150,
+      -32
+     ],
+     [
+      150,
+      0
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "piyoda",
+    "en": 3,
+    "chiziq": [
+     [
+      250,
+      -23.5
+     ],
+     [
+      250,
+      -18
+     ],
+     [
+      248,
+      -10
+     ],
+     [
+      250,
+      0
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "tor",
+    "en": 6,
+    "chiziq": [
+     [
+      48,
+      260
+     ],
+     [
+      48,
+      276
+     ],
+     [
+      48,
+      294
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "tor",
+    "en": 5,
+    "chiziq": [
+     [
+      -34,
+      212
+     ],
+     [
+      -18,
+      210
+     ],
+     [
+      0,
+      212
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "xizmat",
+    "en": 4,
+    "chiziq": [
+     [
+      -31,
+      166
+     ],
+     [
+      -19,
+      169
+     ],
+     [
+      -12,
+      186
+     ],
+     [
+      -12,
+      198
+     ]
+    ],
+    "yorliq": null
+   },
+   {
+    "nom": "",
+    "sinf": "xizmat",
+    "en": 4,
+    "chiziq": [
+     [
+      340,
+      181
+     ],
+     [
+      326,
+      181
+     ],
+     [
+      315,
+      177
+     ],
+     [
+      306,
+      177
+     ]
+    ],
+    "yorliq": null
+   }
+  ],
+  "binolar": [
+   {
+    "p": [
+     [
+      6.4,
+      -67.46
+     ],
+     [
+      62.33,
+      -64.52
+     ],
+     [
+      61.6,
+      -50.54
+     ],
+     [
+      5.67,
+      -53.48
+     ]
+    ],
+    "qavat": 9
+   },
+   {
+    "p": [
+     [
+      86.0,
+      -65.0
+     ],
+     [
+      137.0,
+      -65.0
+     ],
+     [
+      137.0,
+      -52.0
+     ],
+     [
+      86.0,
+      -52.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      163.0,
+      -64.0
+     ],
+     [
+      213.0,
+      -64.0
+     ],
+     [
+      213.0,
+      -50.0
+     ],
+     [
+      163.0,
+      -50.0
+     ]
+    ],
+    "qavat": 9
+   },
+   {
+    "p": [
+     [
+      238.67,
+      -63.66
+     ],
+     [
+      289.6,
+      -66.32
+     ],
+     [
+      290.33,
+      -52.34
+     ],
+     [
+      239.4,
+      -49.68
+     ]
+    ],
+    "qavat": 6
+   },
+   {
+    "p": [
+     [
+      306.0,
+      -68.0
+     ],
+     [
+      328.0,
+      -68.0
+     ],
+     [
+      328.0,
+      -55.0
+     ],
+     [
+      306.0,
+      -55.0
+     ]
+    ],
+    "qavat": 3
+   },
+   {
+    "p": [
+     [
+      357.0,
+      -68.0
+     ],
+     [
+      372.0,
+      -68.0
+     ],
+     [
+      372.0,
+      -55.0
+     ],
+     [
+      357.0,
+      -55.0
+     ]
+    ],
+    "qavat": 2
+   },
+   {
+    "p": [
+     [
+      11.69,
+      -16.0
+     ],
+     [
+      68.55,
+      -19.97
+     ],
+     [
+      69.31,
+      -9.0
+     ],
+     [
+      12.45,
+      -5.03
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      86.0,
+      -13.0
+     ],
+     [
+      129.0,
+      -13.0
+     ],
+     [
+      129.0,
+      -3.0
+     ],
+     [
+      86.0,
+      -3.0
+     ]
+    ],
+    "qavat": 4
+   },
+   {
+    "p": [
+     [
+      175.0,
+      -14.0
+     ],
+     [
+      229.0,
+      -14.0
+     ],
+     [
+      229.0,
+      -3.0
+     ],
+     [
+      175.0,
+      -3.0
+     ]
+    ],
+    "qavat": 7
+   },
+   {
+    "p": [
+     [
+      268.0,
+      -18.0
+     ],
+     [
+      324.0,
+      -18.0
+     ],
+     [
+      324.0,
+      -6.0
+     ],
+     [
+      268.0,
+      -6.0
+     ]
+    ],
+    "qavat": 9
+   },
+   {
+    "p": [
+     [
+      -69.0,
+      -10.0
+     ],
+     [
+      -54.0,
+      -10.0
+     ],
+     [
+      -54.0,
+      32.0
+     ],
+     [
+      -69.0,
+      32.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      -68.52,
+      49.6
+     ],
+     [
+      -55.55,
+      50.5
+     ],
+     [
+      -58.48,
+      92.4
+     ],
+     [
+      -71.45,
+      91.5
+     ]
+    ],
+    "qavat": 4
+   },
+   {
+    "p": [
+     [
+      -66.0,
+      105.0
+     ],
+     [
+      -50.0,
+      105.0
+     ],
+     [
+      -50.0,
+      117.0
+     ],
+     [
+      -66.0,
+      117.0
+     ]
+    ],
+    "qavat": 2
+   },
+   {
+    "p": [
+     [
+      -63.41,
+      146.43
+     ],
+     [
+      -45.45,
+      147.68
+     ],
+     [
+      -48.59,
+      192.57
+     ],
+     [
+      -66.55,
+      191.32
+     ]
+    ],
+    "qavat": 7
+   },
+   {
+    "p": [
+     [
+      -66.0,
+      224.0
+     ],
+     [
+      -48.0,
+      224.0
+     ],
+     [
+      -48.0,
+      278.0
+     ],
+     [
+      -66.0,
+      278.0
+     ]
+    ],
+    "qavat": 9
+   },
+   {
+    "p": [
+     [
+      308.0,
+      10.0
+     ],
+     [
+      323.0,
+      10.0
+     ],
+     [
+      323.0,
+      58.0
+     ],
+     [
+      308.0,
+      58.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      353.0,
+      20.0
+     ],
+     [
+      365.0,
+      20.0
+     ],
+     [
+      365.0,
+      62.0
+     ],
+     [
+      353.0,
+      62.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      305.0,
+      77.0
+     ],
+     [
+      319.0,
+      77.0
+     ],
+     [
+      319.0,
+      115.0
+     ],
+     [
+      305.0,
+      115.0
+     ]
+    ],
+    "qavat": 4
+   },
+   {
+    "p": [
+     [
+      348.0,
+      84.0
+     ],
+     [
+      367.0,
+      84.0
+     ],
+     [
+      367.0,
+      118.0
+     ],
+     [
+      348.0,
+      118.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      307.49,
+      143.48
+     ],
+     [
+      325.46,
+      142.54
+     ],
+     [
+      326.51,
+      162.52
+     ],
+     [
+      308.54,
+      163.46
+     ]
+    ],
+    "qavat": 3
+   },
+   {
+    "p": [
+     [
+      354.0,
+      148.0
+     ],
+     [
+      369.0,
+      148.0
+     ],
+     [
+      369.0,
+      172.0
+     ],
+     [
+      354.0,
+      172.0
+     ]
+    ],
+    "qavat": 2
+   },
+   {
+    "p": [
+     [
+      313.42,
+      196.62
+     ],
+     [
+      329.4,
+      197.46
+     ],
+     [
+      326.58,
+      251.38
+     ],
+     [
+      310.6,
+      250.54
+     ]
+    ],
+    "qavat": 8
+   },
+   {
+    "p": [
+     [
+      360.0,
+      221.0
+     ],
+     [
+      371.0,
+      221.0
+     ],
+     [
+      371.0,
+      260.0
+     ],
+     [
+      360.0,
+      260.0
+     ]
+    ],
+    "qavat": 6
+   },
+   {
+    "p": [
+     [
+      -19.0,
+      267.0
+     ],
+     [
+      32.0,
+      267.0
+     ],
+     [
+      32.0,
+      282.0
+     ],
+     [
+      -19.0,
+      282.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      62.67,
+      268.51
+     ],
+     [
+      105.56,
+      265.51
+     ],
+     [
+      106.33,
+      276.49
+     ],
+     [
+      63.44,
+      279.49
+     ]
+    ],
+    "qavat": 2
+   },
+   {
+    "p": [
+     [
+      124.0,
+      266.0
+     ],
+     [
+      171.0,
+      266.0
+     ],
+     [
+      171.0,
+      277.0
+     ],
+     [
+      124.0,
+      277.0
+     ]
+    ],
+    "qavat": 4
+   },
+   {
+    "p": [
+     [
+      196.24,
+      266.25
+     ],
+     [
+      239.21,
+      267.75
+     ],
+     [
+      238.76,
+      280.75
+     ],
+     [
+      195.79,
+      279.25
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      261.0,
+      269.0
+     ],
+     [
+      319.0,
+      269.0
+     ],
+     [
+      319.0,
+      283.0
+     ],
+     [
+      261.0,
+      283.0
+     ]
+    ],
+    "qavat": 7
+   },
+   {
+    "p": [
+     [
+      5.0,
+      310.0
+     ],
+     [
+      57.0,
+      310.0
+     ],
+     [
+      57.0,
+      323.0
+     ],
+     [
+      5.0,
+      323.0
+     ]
+    ],
+    "qavat": 8
+   },
+   {
+    "p": [
+     [
+      71.67,
+      307.5
+     ],
+     [
+      128.59,
+      304.52
+     ],
+     [
+      129.33,
+      318.5
+     ],
+     [
+      72.41,
+      321.48
+     ]
+    ],
+    "qavat": 6
+   },
+   {
+    "p": [
+     [
+      154.0,
+      304.0
+     ],
+     [
+      206.0,
+      304.0
+     ],
+     [
+      206.0,
+      317.0
+     ],
+     [
+      154.0,
+      317.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      225.0,
+      311.0
+     ],
+     [
+      272.0,
+      311.0
+     ],
+     [
+      272.0,
+      324.0
+     ],
+     [
+      225.0,
+      324.0
+     ]
+    ],
+    "qavat": 9
+   },
+   {
+    "p": [
+     [
+      290.0,
+      311.0
+     ],
+     [
+      321.0,
+      311.0
+     ],
+     [
+      321.0,
+      323.0
+     ],
+     [
+      290.0,
+      323.0
+     ]
+    ],
+    "qavat": 5
+   },
+   {
+    "p": [
+     [
+      359.0,
+      301.0
+     ],
+     [
+      372.0,
+      301.0
+     ],
+     [
+      372.0,
+      323.0
+     ],
+     [
+      359.0,
+      323.0
+     ]
+    ],
+    "qavat": 3
+   }
+  ],
+  "hududlar": [
+   {
+    "nom": "Shimoliy mavze hovlisi",
+    "tur": "park",
+    "p": [
+     [
+      178.0,
+      -3.0
+     ],
+     [
+      228.0,
+      -3.0
+     ],
+     [
+      228.0,
+      15.0
+     ],
+     [
+      178.0,
+      15.0
+     ]
+    ]
+   },
+   {
+    "nom": "Sharqiy daraxtzor",
+    "tur": "park",
+    "p": [
+     [
+      320.07,
+      253.78
+     ],
+     [
+      337.01,
+      252.3
+     ],
+     [
+      338.93,
+      274.22
+     ],
+     [
+      321.99,
+      275.7
+     ]
+    ]
+   },
+   {
+    "nom": "G'arbiy mavze hovlisi",
+    "tur": "park",
+    "p": [
+     [
+      -25.0,
+      83.0
+     ],
+     [
+      -5.0,
+      83.0
+     ],
+     [
+      -5.0,
+      118.0
+     ],
+     [
+      -25.0,
+      118.0
+     ]
+    ]
+   },
+   {
+    "nom": "Janubiy mavze hovlisi",
+    "tur": "park",
+    "p": [
+     [
+      64.91,
+      280.43
+     ],
+     [
+      105.81,
+      277.57
+     ],
+     [
+      106.09,
+      281.57
+     ],
+     [
+      65.19,
+      284.43
+     ]
+    ]
+   }
+  ]
+ }
+}
